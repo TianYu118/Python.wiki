@@ -45,3 +45,23 @@ print("响应状态：",r.status_code)
  * $：匹配字符串结尾
  * \A：仅匹配字符串开头
  * \Z；仅匹配字符串结尾
+## 5. re模块及其方法
+### *search()函数*
+<br>re模块的search()函数匹配并提取第一个符合规律的内容，返回一个正则表达式对象。
+```Python
+ re.match(pattern,string,flags=0)
+```
+ * pattern: 为匹配的正则表达式
+ * string：为要匹配的字符串
+ * flags：标志位，用于控制正则表达式的匹配方式。
+### *sub()函数*
+```python
+re.sub(pattern,repl,string,count=0,flags=0)
+```
+ * pattern为匹配的正则表达式
+ * repl为替换的字符串
+ * string为要被查找替换的原始字符串
+ * counts为模式匹配后替换的最大次数，默认0表示替换所有的匹配
+ * flags为标志位，用于控制正则表达式的匹配方式
+### *findall()函数*
+ 
