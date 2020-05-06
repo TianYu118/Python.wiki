@@ -7,3 +7,5 @@
 import lxml
 from lxml import etree
 ```
+![图片](https://github.com/TianYu118/Python/blob/master/%E8%B0%93%E8%AF%8D%E8%A1%A8.png)
+![图片](https://github.com/TianYu118/Python/blob/master/%E6%89%B9%E6%B3%A8%202020-05-05%20231348.png)
